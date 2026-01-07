@@ -1,0 +1,11 @@
+C:\Users\ACT-STUDENT\Desktop\Caputol_Activity3\bin\Debug\Caputol_Activity3.exe.config
+C:\Users\ACT-STUDENT\Desktop\Caputol_Activity3\bin\Debug\Caputol_Activity3.exe
+C:\Users\ACT-STUDENT\Desktop\Caputol_Activity3\bin\Debug\Caputol_Activity3.pdb
+C:\Users\ACT-STUDENT\Desktop\Caputol_Activity3\obj\Debug\Caputol_Activity3.csproj.AssemblyReference.cache
+C:\Users\ACT-STUDENT\Desktop\Caputol_Activity3\obj\Debug\Caputol_Activity3.Form1.resources
+C:\Users\ACT-STUDENT\Desktop\Caputol_Activity3\obj\Debug\Caputol_Activity3.Properties.Resources.resources
+C:\Users\ACT-STUDENT\Desktop\Caputol_Activity3\obj\Debug\Caputol_Activity3.csproj.GenerateResource.cache
+C:\Users\ACT-STUDENT\Desktop\Caputol_Activity3\obj\Debug\Caputol_Activity3.csproj.CoreCompileInputs.cache
+C:\Users\ACT-STUDENT\Desktop\Caputol_Activity3\obj\Debug\Caputol_Activity3.exe
+C:\Users\ACT-STUDENT\Desktop\Caputol_Activity3\obj\Debug\Caputol_Activity3.pdb
+C:\Users\ACT-STUDENT\Desktop\Caputol_Activity3\obj\Debug\Caputol_Activity3.exe.config
